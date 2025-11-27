@@ -1,0 +1,49 @@
+section {
+  border: 2px black solid;
+  max-width: 75vh;
+  margin: auto;
+  margin-top: 25vh;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxyr9ngdJ2JUV11US8VdnMxsftY032A2QYA&s);
+
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#text {
+  text-align: center;
+}
+
+div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5vh;
+}
+
+button {
+  width: 30%;
+  background: #000;
+  color: aliceblue;
+  height: 30px;
+}
+
+#left {
+  position: absolute;
+  width: 30%;
+  background: #000;
+  color: white;
+}
+
+#left:hover {
+  background: green;
+}
+
+button:hover {
+  background: red;
+}
+
+button:active {
+  background: green;
+  transition: all;
+}
